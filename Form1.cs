@@ -35,10 +35,10 @@ namespace project_of_oop2
             }
 
             CheckBox[] checks = {
-                checkBox_chkKiloKfc, checkBox_chkHalfKiloKfc, checkBox_chkQuarterKfc,
+                checkBox_2piece, checkBox_4piece, checkBox_6piece,
                 checkBox_barbecue, checkBox_spicy, checkBox_cheese, checkBox_toum,
                 checkBox_ranch, checkBox_bigTasty, checkBox_buffalo, checkBox_mayonnaise,
-                checkBox_rizo, checkBox_fries, checkBox_basmati, checkBox_pickles,
+                checkBox_rizo, checkBox_fries, checkBox_basmati, checkBox_coleslaw,
                 checkBox_cucumberpickles, checkBox_tahini, checkBox_mixedpickles,
                 checkBox_musahab, checkBox_cocacola, checkBox_pepsi,
                 checkBox_sevenup, checkBox_water
@@ -81,9 +81,9 @@ namespace project_of_oop2
             dgvOrder.Rows.Clear();
             total = 0;
 
-            AddCheck(checkBox_chkKiloKfc, 1000);
-            AddCheck(checkBox_chkHalfKiloKfc, 500);
-            AddCheck(checkBox_chkQuarterKfc, 300);
+            AddCheck(checkBox_2piece, 65);
+            AddCheck(checkBox_4piece, 120);
+            AddCheck(checkBox_6piece, 160);
 
             AddCheck(checkBox_barbecue, 10);
             AddCheck(checkBox_spicy, 10);
@@ -97,7 +97,7 @@ namespace project_of_oop2
             AddCheck(checkBox_rizo, 30);
             AddCheck(checkBox_fries, 20);
             AddCheck(checkBox_basmati, 25);
-            AddCheck(checkBox_pickles, 10);
+            AddCheck(checkBox_coleslaw, 25);
             AddCheck(checkBox_cucumberpickles, 15);
             AddCheck(checkBox_tahini, 10);
             AddCheck(checkBox_mixedpickles, 15);
@@ -168,7 +168,7 @@ namespace project_of_oop2
                 return;
             }
 
-            MessageBox.Show("Your order has been sent successfully!", "Order Confirmed",
+            MessageBox.Show("تم إرسال طلبك بنجاح!", "Order Confirmed",
                 MessageBoxButtons.OK, MessageBoxIcon.Information);
         }
 
@@ -223,7 +223,7 @@ namespace project_of_oop2
             if (!char.IsDigit(e.KeyChar) && !char.IsControl(e.KeyChar))
             {
                 e.Handled = true;
-                MessageBox.Show("Please enter numbers only", "Error",
+                MessageBox.Show("الرجاء ادخال ارقام فقط !!!", "Error",
                     MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
         }
@@ -240,15 +240,55 @@ namespace project_of_oop2
 
         private void mnuaabout_Click(object sender, EventArgs e)
         {
-            MessageBox.Show("Welcome to Chicken Mix restaurant", "About",
+            MessageBox.Show("مرحباً بكم في مطعم تشيكن ميكس يوما سعيدا", "About",
                 MessageBoxButtons.OK, MessageBoxIcon.Information);
         }
 
-        // سيبهم: الـ Designer مربوط بيهم
-        private void lab_order_Click(object sender, EventArgs e) { }
-        private void label20_Click(object sender, EventArgs e) { }
-        private void checkBox_toum_CheckedChanged(object sender, EventArgs e) { }
-        private void groupBox_shawarma_Enter(object sender, EventArgs e) { }
-        private void grboxkentucky_Enter(object sender, EventArgs e) { }
+        
+        private void lab_order_Click(object sender, EventArgs e) 
+        {
+        
+        }
+        private void label20_Click(object sender, EventArgs e) 
+        {
+
+        }
+        private void checkBox_toum_CheckedChanged(object sender, EventArgs e) 
+        {
+
+        }
+        private void groupBox_shawarma_Enter(object sender, EventArgs e) 
+        {
+
+        }
+        private void grboxkentucky_Enter(object sender, EventArgs e) 
+        {
+            
+        }
+
+        private void label_shawarmaarabic_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void label_shawarmadouble_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void checkBox_cucumberpickles_CheckedChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void checkBox_4piece_CheckedChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void lblStatus_Click(object sender, EventArgs e)
+        {
+            lblStatus.Text = "Date: " + DateTime.Now.ToString("dd/MM/yyyy  HH:mm");
+        }
     }
 }

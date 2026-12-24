@@ -37,13 +37,13 @@
             this.mnuexit = new System.Windows.Forms.ToolStripMenuItem();
             this.mnuhelp = new System.Windows.Forms.ToolStripMenuItem();
             this.mnuaabout = new System.Windows.Forms.ToolStripMenuItem();
-            this.grboxkentucky = new System.Windows.Forms.GroupBox();
+            this.grboxbroasted = new System.Windows.Forms.GroupBox();
             this.label7 = new System.Windows.Forms.Label();
-            this.checkBox_chkQuarterKfc = new System.Windows.Forms.CheckBox();
+            this.checkBox_6piece = new System.Windows.Forms.CheckBox();
             this.label3 = new System.Windows.Forms.Label();
             this.label5 = new System.Windows.Forms.Label();
-            this.checkBox_chkHalfKiloKfc = new System.Windows.Forms.CheckBox();
-            this.checkBox_chkKiloKfc = new System.Windows.Forms.CheckBox();
+            this.checkBox_4piece = new System.Windows.Forms.CheckBox();
+            this.checkBox_2piece = new System.Windows.Forms.CheckBox();
             this.txtshawarmadouble = new System.Windows.Forms.TextBox();
             this.txtshawarmasyrian = new System.Windows.Forms.TextBox();
             this.txtshawarmabox = new System.Windows.Forms.TextBox();
@@ -76,7 +76,7 @@
             this.checkBox_water = new System.Windows.Forms.CheckBox();
             this.checkBox_basmati = new System.Windows.Forms.CheckBox();
             this.checkBox_musahab = new System.Windows.Forms.CheckBox();
-            this.checkBox_pickles = new System.Windows.Forms.CheckBox();
+            this.checkBox_coleslaw = new System.Windows.Forms.CheckBox();
             this.checkBox_mixedpickles = new System.Windows.Forms.CheckBox();
             this.checkBox_cucumberpickles = new System.Windows.Forms.CheckBox();
             this.checkBox_tahini = new System.Windows.Forms.CheckBox();
@@ -106,14 +106,17 @@
             this.btn_neworder = new System.Windows.Forms.Button();
             this.btn_print = new System.Windows.Forms.Button();
             this.dgvOrder = new System.Windows.Forms.DataGridView();
+            this.statusStrip1 = new System.Windows.Forms.StatusStrip();
+            this.lblStatus = new System.Windows.Forms.ToolStripStatusLabel();
             this.panel1.SuspendLayout();
             this.menuStrip.SuspendLayout();
-            this.grboxkentucky.SuspendLayout();
+            this.grboxbroasted.SuspendLayout();
             this.groupBox_Shawarma.SuspendLayout();
             this.groupBox4_Additions.SuspendLayout();
             this.groupBox_Sauces.SuspendLayout();
             this.groupBox_customerinformation.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.dgvOrder)).BeginInit();
+            this.statusStrip1.SuspendLayout();
             this.SuspendLayout();
             // 
             // panel1
@@ -199,42 +202,42 @@
             this.mnuaabout.Text = "About";
             this.mnuaabout.Click += new System.EventHandler(this.mnuaabout_Click);
             // 
-            // grboxkentucky
+            // grboxbroasted
             // 
-            this.grboxkentucky.Controls.Add(this.label7);
-            this.grboxkentucky.Controls.Add(this.checkBox_chkQuarterKfc);
-            this.grboxkentucky.Controls.Add(this.label3);
-            this.grboxkentucky.Controls.Add(this.label5);
-            this.grboxkentucky.Controls.Add(this.checkBox_chkHalfKiloKfc);
-            this.grboxkentucky.Controls.Add(this.checkBox_chkKiloKfc);
-            this.grboxkentucky.Font = new System.Drawing.Font("Times New Roman", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.grboxkentucky.ForeColor = System.Drawing.SystemColors.ControlText;
-            this.grboxkentucky.Location = new System.Drawing.Point(14, 116);
-            this.grboxkentucky.Name = "grboxkentucky";
-            this.grboxkentucky.Size = new System.Drawing.Size(319, 217);
-            this.grboxkentucky.TabIndex = 2;
-            this.grboxkentucky.TabStop = false;
-            this.grboxkentucky.Text = "KFC Section-قسم الكنتاكي";
+            this.grboxbroasted.Controls.Add(this.label7);
+            this.grboxbroasted.Controls.Add(this.checkBox_6piece);
+            this.grboxbroasted.Controls.Add(this.label3);
+            this.grboxbroasted.Controls.Add(this.label5);
+            this.grboxbroasted.Controls.Add(this.checkBox_4piece);
+            this.grboxbroasted.Controls.Add(this.checkBox_2piece);
+            this.grboxbroasted.Font = new System.Drawing.Font("Times New Roman", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.grboxbroasted.ForeColor = System.Drawing.SystemColors.ControlText;
+            this.grboxbroasted.Location = new System.Drawing.Point(14, 116);
+            this.grboxbroasted.Name = "grboxbroasted";
+            this.grboxbroasted.Size = new System.Drawing.Size(319, 217);
+            this.grboxbroasted.TabIndex = 2;
+            this.grboxbroasted.TabStop = false;
+            this.grboxbroasted.Text = "Broasted-بروست";
             // 
             // label7
             // 
             this.label7.AutoSize = true;
             this.label7.Font = new System.Drawing.Font("Times New Roman", 8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label7.Location = new System.Drawing.Point(91, 176);
+            this.label7.Location = new System.Drawing.Point(73, 175);
             this.label7.Name = "label7";
-            this.label7.Size = new System.Drawing.Size(72, 19);
+            this.label7.Size = new System.Drawing.Size(108, 19);
             this.label7.TabIndex = 3;
-            this.label7.Text = "(خبز-توميه)";
+            this.label7.Text = "(خبز-توميه-بيبسي)";
             // 
-            // checkBox_chkQuarterKfc
+            // checkBox_6piece
             // 
-            this.checkBox_chkQuarterKfc.AutoSize = true;
-            this.checkBox_chkQuarterKfc.Location = new System.Drawing.Point(0, 142);
-            this.checkBox_chkQuarterKfc.Name = "checkBox_chkQuarterKfc";
-            this.checkBox_chkQuarterKfc.Size = new System.Drawing.Size(225, 31);
-            this.checkBox_chkQuarterKfc.TabIndex = 5;
-            this.checkBox_chkQuarterKfc.Text = "ربع كيلو كنتاكي(300ج)";
-            this.checkBox_chkQuarterKfc.UseVisualStyleBackColor = true;
+            this.checkBox_6piece.AutoSize = true;
+            this.checkBox_6piece.Location = new System.Drawing.Point(11, 137);
+            this.checkBox_6piece.Name = "checkBox_6piece";
+            this.checkBox_6piece.Size = new System.Drawing.Size(250, 31);
+            this.checkBox_6piece.TabIndex = 5;
+            this.checkBox_6piece.Text = "وجبه6قطع بروست(160ج)";
+            this.checkBox_6piece.UseVisualStyleBackColor = true;
             // 
             // label3
             // 
@@ -256,25 +259,26 @@
             this.label5.TabIndex = 3;
             this.label5.Text = "(خبز-توميه-بيبسي)";
             // 
-            // checkBox_chkHalfKiloKfc
+            // checkBox_4piece
             // 
-            this.checkBox_chkHalfKiloKfc.AutoSize = true;
-            this.checkBox_chkHalfKiloKfc.Location = new System.Drawing.Point(0, 85);
-            this.checkBox_chkHalfKiloKfc.Name = "checkBox_chkHalfKiloKfc";
-            this.checkBox_chkHalfKiloKfc.Size = new System.Drawing.Size(241, 31);
-            this.checkBox_chkHalfKiloKfc.TabIndex = 5;
-            this.checkBox_chkHalfKiloKfc.Text = "نصف كيلو كنتاكي(500ج)";
-            this.checkBox_chkHalfKiloKfc.UseVisualStyleBackColor = true;
+            this.checkBox_4piece.AutoSize = true;
+            this.checkBox_4piece.Location = new System.Drawing.Point(12, 85);
+            this.checkBox_4piece.Name = "checkBox_4piece";
+            this.checkBox_4piece.Size = new System.Drawing.Size(250, 31);
+            this.checkBox_4piece.TabIndex = 5;
+            this.checkBox_4piece.Text = "وجبه4قطع بروست(120ج)";
+            this.checkBox_4piece.UseVisualStyleBackColor = true;
+            this.checkBox_4piece.CheckedChanged += new System.EventHandler(this.checkBox_4piece_CheckedChanged);
             // 
-            // checkBox_chkKiloKfc
+            // checkBox_2piece
             // 
-            this.checkBox_chkKiloKfc.AutoSize = true;
-            this.checkBox_chkKiloKfc.Location = new System.Drawing.Point(0, 34);
-            this.checkBox_chkKiloKfc.Name = "checkBox_chkKiloKfc";
-            this.checkBox_chkKiloKfc.Size = new System.Drawing.Size(202, 31);
-            this.checkBox_chkKiloKfc.TabIndex = 5;
-            this.checkBox_chkKiloKfc.Text = "كيلو كنتاكي(1000ج)";
-            this.checkBox_chkKiloKfc.UseVisualStyleBackColor = true;
+            this.checkBox_2piece.AutoSize = true;
+            this.checkBox_2piece.Location = new System.Drawing.Point(11, 29);
+            this.checkBox_2piece.Name = "checkBox_2piece";
+            this.checkBox_2piece.Size = new System.Drawing.Size(245, 31);
+            this.checkBox_2piece.TabIndex = 5;
+            this.checkBox_2piece.Text = "وجبه2قطعه بروست(65ج)";
+            this.checkBox_2piece.UseVisualStyleBackColor = true;
             // 
             // txtshawarmadouble
             // 
@@ -324,18 +328,18 @@
             // textBox_customername
             // 
             this.textBox_customername.Font = new System.Drawing.Font("Tahoma", 8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.textBox_customername.Location = new System.Drawing.Point(176, 30);
+            this.textBox_customername.Location = new System.Drawing.Point(6, 44);
             this.textBox_customername.Name = "textBox_customername";
-            this.textBox_customername.Size = new System.Drawing.Size(350, 27);
+            this.textBox_customername.Size = new System.Drawing.Size(260, 27);
             this.textBox_customername.TabIndex = 4;
             // 
             // textBox_phone
             // 
             this.textBox_phone.Font = new System.Drawing.Font("Tahoma", 8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.textBox_phone.Location = new System.Drawing.Point(176, 72);
+            this.textBox_phone.Location = new System.Drawing.Point(285, 43);
             this.textBox_phone.MaxLength = 11;
             this.textBox_phone.Name = "textBox_phone";
-            this.textBox_phone.Size = new System.Drawing.Size(350, 27);
+            this.textBox_phone.Size = new System.Drawing.Size(250, 27);
             this.textBox_phone.TabIndex = 4;
             this.textBox_phone.KeyPress += new System.Windows.Forms.KeyPressEventHandler(this.textBox_phone_KeyPress);
             // 
@@ -394,11 +398,12 @@
             // 
             this.label_shawarmaarabic.AutoSize = true;
             this.label_shawarmaarabic.Font = new System.Drawing.Font("Times New Roman", 10F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_shawarmaarabic.Location = new System.Drawing.Point(139, 165);
+            this.label_shawarmaarabic.Location = new System.Drawing.Point(142, 160);
             this.label_shawarmaarabic.Name = "label_shawarmaarabic";
             this.label_shawarmaarabic.Size = new System.Drawing.Size(156, 22);
             this.label_shawarmaarabic.TabIndex = 0;
             this.label_shawarmaarabic.Text = "شاورما عربي(100ج)";
+            this.label_shawarmaarabic.Click += new System.EventHandler(this.label_shawarmaarabic_Click);
             // 
             // label_shawarmadouble
             // 
@@ -409,6 +414,7 @@
             this.label_shawarmadouble.Size = new System.Drawing.Size(183, 22);
             this.label_shawarmadouble.TabIndex = 0;
             this.label_shawarmadouble.Text = "شاورما عربي دبل(150ج)";
+            this.label_shawarmadouble.Click += new System.EventHandler(this.label_shawarmadouble_Click);
             // 
             // label_shawarmabox
             // 
@@ -537,7 +543,7 @@
             this.groupBox4_Additions.Controls.Add(this.checkBox_water);
             this.groupBox4_Additions.Controls.Add(this.checkBox_basmati);
             this.groupBox4_Additions.Controls.Add(this.checkBox_musahab);
-            this.groupBox4_Additions.Controls.Add(this.checkBox_pickles);
+            this.groupBox4_Additions.Controls.Add(this.checkBox_coleslaw);
             this.groupBox4_Additions.Controls.Add(this.checkBox_mixedpickles);
             this.groupBox4_Additions.Controls.Add(this.checkBox_cucumberpickles);
             this.groupBox4_Additions.Controls.Add(this.checkBox_tahini);
@@ -589,16 +595,16 @@
             this.checkBox_musahab.Text = "مسحب(30ج)";
             this.checkBox_musahab.UseVisualStyleBackColor = true;
             // 
-            // checkBox_pickles
+            // checkBox_coleslaw
             // 
-            this.checkBox_pickles.AutoSize = true;
-            this.checkBox_pickles.Font = new System.Drawing.Font("Times New Roman", 8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.checkBox_pickles.Location = new System.Drawing.Point(7, 68);
-            this.checkBox_pickles.Name = "checkBox_pickles";
-            this.checkBox_pickles.Size = new System.Drawing.Size(95, 23);
-            this.checkBox_pickles.TabIndex = 5;
-            this.checkBox_pickles.Text = "مخلل(10ج)";
-            this.checkBox_pickles.UseVisualStyleBackColor = true;
+            this.checkBox_coleslaw.AutoSize = true;
+            this.checkBox_coleslaw.Font = new System.Drawing.Font("Times New Roman", 8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.checkBox_coleslaw.Location = new System.Drawing.Point(7, 68);
+            this.checkBox_coleslaw.Name = "checkBox_coleslaw";
+            this.checkBox_coleslaw.Size = new System.Drawing.Size(114, 23);
+            this.checkBox_coleslaw.TabIndex = 5;
+            this.checkBox_coleslaw.Text = "كول سلو(25ج)";
+            this.checkBox_coleslaw.UseVisualStyleBackColor = true;
             // 
             // checkBox_mixedpickles
             // 
@@ -622,6 +628,7 @@
             this.checkBox_cucumberpickles.Text = "خيار مخلل(15ج)";
             this.checkBox_cucumberpickles.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             this.checkBox_cucumberpickles.UseVisualStyleBackColor = true;
+            this.checkBox_cucumberpickles.CheckedChanged += new System.EventHandler(this.checkBox_cucumberpickles_CheckedChanged);
             // 
             // checkBox_tahini
             // 
@@ -692,7 +699,7 @@
             // label_price
             // 
             this.label_price.AutoSize = true;
-            this.label_price.BackColor = System.Drawing.Color.Red;
+            this.label_price.BackColor = System.Drawing.Color.WhiteSmoke;
             this.label_price.Font = new System.Drawing.Font("Times New Roman", 16F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label_price.Location = new System.Drawing.Point(312, 564);
             this.label_price.Name = "label_price";
@@ -832,7 +839,7 @@
             this.groupBox_customerinformation.Controls.Add(this.textBox_phone);
             this.groupBox_customerinformation.Location = new System.Drawing.Point(640, 132);
             this.groupBox_customerinformation.Name = "groupBox_customerinformation";
-            this.groupBox_customerinformation.Size = new System.Drawing.Size(548, 230);
+            this.groupBox_customerinformation.Size = new System.Drawing.Size(548, 178);
             this.groupBox_customerinformation.TabIndex = 7;
             this.groupBox_customerinformation.TabStop = false;
             this.groupBox_customerinformation.Text = "Customer Information-معلومات العميل";
@@ -840,17 +847,17 @@
             // label_address
             // 
             this.label_address.AutoSize = true;
-            this.label_address.Location = new System.Drawing.Point(23, 159);
+            this.label_address.Location = new System.Drawing.Point(6, 103);
             this.label_address.Name = "label_address";
-            this.label_address.Size = new System.Drawing.Size(74, 19);
+            this.label_address.Size = new System.Drawing.Size(130, 19);
             this.label_address.TabIndex = 7;
-            this.label_address.Text = "Address";
+            this.label_address.Text = "Address-العنوان";
             // 
             // textBox_address
             // 
             this.textBox_address.Enabled = false;
             this.textBox_address.Font = new System.Drawing.Font("Tahoma", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.textBox_address.Location = new System.Drawing.Point(23, 174);
+            this.textBox_address.Location = new System.Drawing.Point(10, 116);
             this.textBox_address.Name = "textBox_address";
             this.textBox_address.Size = new System.Drawing.Size(503, 36);
             this.textBox_address.TabIndex = 6;
@@ -858,61 +865,63 @@
             // radioButton_branchpickup
             // 
             this.radioButton_branchpickup.AutoSize = true;
-            this.radioButton_branchpickup.Location = new System.Drawing.Point(322, 126);
+            this.radioButton_branchpickup.Location = new System.Drawing.Point(322, 80);
             this.radioButton_branchpickup.Name = "radioButton_branchpickup";
-            this.radioButton_branchpickup.Size = new System.Drawing.Size(148, 23);
+            this.radioButton_branchpickup.Size = new System.Drawing.Size(167, 23);
             this.radioButton_branchpickup.TabIndex = 5;
             this.radioButton_branchpickup.TabStop = true;
-            this.radioButton_branchpickup.Text = "Branch pickup";
+            this.radioButton_branchpickup.Text = "الاستلام من الفرع";
             this.radioButton_branchpickup.UseVisualStyleBackColor = true;
             // 
             // radioButton_delivery
             // 
             this.radioButton_delivery.AutoSize = true;
-            this.radioButton_delivery.Location = new System.Drawing.Point(10, 126);
+            this.radioButton_delivery.Location = new System.Drawing.Point(10, 80);
             this.radioButton_delivery.Name = "radioButton_delivery";
-            this.radioButton_delivery.Size = new System.Drawing.Size(101, 23);
+            this.radioButton_delivery.Size = new System.Drawing.Size(82, 23);
             this.radioButton_delivery.TabIndex = 5;
             this.radioButton_delivery.TabStop = true;
-            this.radioButton_delivery.Text = "Delivery";
+            this.radioButton_delivery.Text = "توصيل";
             this.radioButton_delivery.UseVisualStyleBackColor = true;
             this.radioButton_delivery.CheckedChanged += new System.EventHandler(this.radioButton_delivery_CheckedChanged);
             // 
             // label_phone
             // 
             this.label_phone.AutoSize = true;
-            this.label_phone.Location = new System.Drawing.Point(6, 75);
+            this.label_phone.Location = new System.Drawing.Point(281, 30);
             this.label_phone.Name = "label_phone";
-            this.label_phone.Size = new System.Drawing.Size(135, 19);
+            this.label_phone.Size = new System.Drawing.Size(220, 19);
             this.label_phone.TabIndex = 0;
-            this.label_phone.Text = "Phone Number:";
+            this.label_phone.Text = "Phone Number-رقم التلفون";
             // 
             // label_namecustomer
             // 
             this.label_namecustomer.AutoSize = true;
             this.label_namecustomer.Location = new System.Drawing.Point(6, 30);
             this.label_namecustomer.Name = "label_namecustomer";
-            this.label_namecustomer.Size = new System.Drawing.Size(145, 19);
+            this.label_namecustomer.Size = new System.Drawing.Size(226, 19);
             this.label_namecustomer.TabIndex = 0;
-            this.label_namecustomer.Text = "Customer Name:";
+            this.label_namecustomer.Text = "Customer Nameاسم العميل\r\n";
             // 
             // btn_neworder
             // 
-            this.btn_neworder.Location = new System.Drawing.Point(667, 390);
+            this.btn_neworder.Font = new System.Drawing.Font("Tahoma", 10F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btn_neworder.Location = new System.Drawing.Point(650, 322);
             this.btn_neworder.Name = "btn_neworder";
             this.btn_neworder.Size = new System.Drawing.Size(150, 40);
             this.btn_neworder.TabIndex = 8;
-            this.btn_neworder.Text = "New Order";
+            this.btn_neworder.Text = "طلب جديد";
             this.btn_neworder.UseVisualStyleBackColor = true;
             this.btn_neworder.Click += new System.EventHandler(this.btn_neworder_Click);
             // 
             // btn_print
             // 
-            this.btn_print.Location = new System.Drawing.Point(962, 390);
+            this.btn_print.Font = new System.Drawing.Font("Tahoma", 10F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btn_print.Location = new System.Drawing.Point(962, 324);
             this.btn_print.Name = "btn_print";
             this.btn_print.Size = new System.Drawing.Size(148, 39);
             this.btn_print.TabIndex = 8;
-            this.btn_print.Text = "Print Invoice";
+            this.btn_print.Text = "طباعة الفاتورة";
             this.btn_print.UseVisualStyleBackColor = true;
             this.btn_print.Click += new System.EventHandler(this.btn_print_Click);
             // 
@@ -920,12 +929,31 @@
             // 
             this.dgvOrder.BackgroundColor = System.Drawing.SystemColors.ButtonFace;
             this.dgvOrder.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            this.dgvOrder.Location = new System.Drawing.Point(640, 441);
+            this.dgvOrder.Location = new System.Drawing.Point(640, 375);
             this.dgvOrder.Name = "dgvOrder";
             this.dgvOrder.RowHeadersWidth = 62;
             this.dgvOrder.RowTemplate.Height = 29;
-            this.dgvOrder.Size = new System.Drawing.Size(548, 178);
+            this.dgvOrder.Size = new System.Drawing.Size(548, 244);
             this.dgvOrder.TabIndex = 9;
+            // 
+            // statusStrip1
+            // 
+            this.statusStrip1.BackColor = System.Drawing.Color.Gray;
+            this.statusStrip1.ImageScalingSize = new System.Drawing.Size(24, 24);
+            this.statusStrip1.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
+            this.lblStatus});
+            this.statusStrip1.Location = new System.Drawing.Point(0, 599);
+            this.statusStrip1.Name = "statusStrip1";
+            this.statusStrip1.Size = new System.Drawing.Size(1236, 32);
+            this.statusStrip1.TabIndex = 10;
+            this.statusStrip1.Text = "statusStrip1";
+            // 
+            // lblStatus
+            // 
+            this.lblStatus.Name = "lblStatus";
+            this.lblStatus.Size = new System.Drawing.Size(96, 25);
+            this.lblStatus.Text = "date&&time";
+            this.lblStatus.Click += new System.EventHandler(this.lblStatus_Click);
             // 
             // Form1
             // 
@@ -933,6 +961,7 @@
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.AutoValidate = System.Windows.Forms.AutoValidate.EnableAllowFocusChange;
             this.ClientSize = new System.Drawing.Size(1236, 631);
+            this.Controls.Add(this.statusStrip1);
             this.Controls.Add(this.btn_print);
             this.Controls.Add(this.dgvOrder);
             this.Controls.Add(this.btn_neworder);
@@ -956,7 +985,7 @@
             this.Controls.Add(this.groupBox_Shawarma);
             this.Controls.Add(this.groupBox_Sauces);
             this.Controls.Add(this.groupBox4_Additions);
-            this.Controls.Add(this.grboxkentucky);
+            this.Controls.Add(this.grboxbroasted);
             this.Controls.Add(this.panel1);
             this.Controls.Add(this.menuStrip);
             this.Font = new System.Drawing.Font("Tahoma", 8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
@@ -968,8 +997,8 @@
             this.panel1.PerformLayout();
             this.menuStrip.ResumeLayout(false);
             this.menuStrip.PerformLayout();
-            this.grboxkentucky.ResumeLayout(false);
-            this.grboxkentucky.PerformLayout();
+            this.grboxbroasted.ResumeLayout(false);
+            this.grboxbroasted.PerformLayout();
             this.groupBox_Shawarma.ResumeLayout(false);
             this.groupBox_Shawarma.PerformLayout();
             this.groupBox4_Additions.ResumeLayout(false);
@@ -979,6 +1008,8 @@
             this.groupBox_customerinformation.ResumeLayout(false);
             this.groupBox_customerinformation.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)(this.dgvOrder)).EndInit();
+            this.statusStrip1.ResumeLayout(false);
+            this.statusStrip1.PerformLayout();
             this.ResumeLayout(false);
             this.PerformLayout();
 
@@ -995,7 +1026,7 @@
         private System.Windows.Forms.ToolStripMenuItem mnuexit;
         private System.Windows.Forms.ToolStripMenuItem mnuhelp;
         private System.Windows.Forms.ToolStripMenuItem mnuaabout;
-        private System.Windows.Forms.GroupBox grboxkentucky;
+        private System.Windows.Forms.GroupBox grboxbroasted;
         private System.Windows.Forms.TextBox txtshawarmadouble;
         private System.Windows.Forms.TextBox txtshawarmasyrian;
         private System.Windows.Forms.TextBox txtshawarmabox;
@@ -1006,9 +1037,9 @@
         private System.Windows.Forms.Label label7;
         private System.Windows.Forms.Label label5;
         private System.Windows.Forms.Label label3;
-        private System.Windows.Forms.CheckBox checkBox_chkQuarterKfc;
-        private System.Windows.Forms.CheckBox checkBox_chkHalfKiloKfc;
-        private System.Windows.Forms.CheckBox checkBox_chkKiloKfc;
+        private System.Windows.Forms.CheckBox checkBox_6piece;
+        private System.Windows.Forms.CheckBox checkBox_4piece;
+        private System.Windows.Forms.CheckBox checkBox_2piece;
         private System.Windows.Forms.GroupBox groupBox_Shawarma;
         private System.Windows.Forms.Label label10;
         private System.Windows.Forms.Label label_crispyarabic;
@@ -1035,7 +1066,7 @@
         private System.Windows.Forms.Label label_price;
         private System.Windows.Forms.CheckBox checkBox_rizo;
         private System.Windows.Forms.CheckBox checkBox_fries;
-        private System.Windows.Forms.CheckBox checkBox_pickles;
+        private System.Windows.Forms.CheckBox checkBox_coleslaw;
         private System.Windows.Forms.CheckBox checkBox_basmati;
         private System.Windows.Forms.CheckBox checkBox_musahab;
         private System.Windows.Forms.CheckBox checkBox_tahini;
@@ -1064,6 +1095,8 @@
         private System.Windows.Forms.Button btn_neworder;
         private System.Windows.Forms.Button btn_print;
         private System.Windows.Forms.DataGridView dgvOrder;
+        private System.Windows.Forms.StatusStrip statusStrip1;
+        private System.Windows.Forms.ToolStripStatusLabel lblStatus;
     }
 }
 
